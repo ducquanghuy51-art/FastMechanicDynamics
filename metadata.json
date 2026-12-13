@@ -1,0 +1,6 @@
+{
+  "name": "JSAtlas — fastmechanicdynamics",
+  "description": "Thư viện tính toán thuần và dựng hình SceneIR cho Cơ học, Động lực học, Dao động & Sóng cơ kèm ứng dụng kiểm soát API JSAtlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

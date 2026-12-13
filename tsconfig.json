@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "fastmechanicdynamics": ["./src/packages/fastmechanicdynamics/index.ts"],
+      "fastmechanicdynamics/ir": ["./src/packages/fastmechanicdynamics/ir/index.ts"],
+      "fastmechanicdynamics/svg": ["./src/packages/fastmechanicdynamics/drivers/svg/index.ts"],
+      "fastmechanicdynamics/canvas": ["./src/packages/fastmechanicdynamics/drivers/canvas/index.ts"],
+      "fastmechanicdynamics/themes": ["./src/packages/fastmechanicdynamics/themes/index.ts"],
+      "fastmechanicdynamics/errors": ["./src/packages/fastmechanicdynamics/errors/index.ts"],
+      "fastmechanicdynamics/serialization": ["./src/packages/fastmechanicdynamics/serialization/index.ts"],
+      "fastmechanicdynamics/types": ["./src/packages/fastmechanicdynamics/types/index.ts"],
+      "@/*": ["./*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist", "src/packages/fastmechanicdynamics/tests"]
+}
